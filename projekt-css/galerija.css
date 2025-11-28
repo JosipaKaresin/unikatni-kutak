@@ -1,0 +1,544 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(237, 236, 236);
+}
+
+.galerija3 {
+  position: relative;
+  width: 500px;
+  justify-self: center;
+  margin-top: 20px;
+  box-shadow: 2px 5px 3px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+.mySlides img {
+  margin-top: 18px;
+  margin-left: 5px;
+}
+
+/* Add a pointer when hovering over the thumbnail images */
+.cursor {
+  cursor: pointer;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 30%;
+  width: auto;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 26px;
+  border-radius: 0 3px 3px 0;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 150px;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: white;
+  font-size: 14px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 10px;
+}
+
+/* Container for image text */
+/* .caption-container {
+  text-align: center;
+  background-color: #545353;
+  padding: 2px 16px;
+  color: white;
+  font-family: Segoe print;
+  margin: 4px;
+} */
+
+/* .row:after {
+  content: "";
+  display: table;
+  clear: both;
+} */
+
+/* Six columns side by side */
+/* .column {
+  float: left;
+  width: 19.8%;
+  margin-left: 1px;
+} */
+
+/* Add a transparency effect for thumnbail images */
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+
+.dalje {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.dalje a {
+  text-decoration: none;
+  margin-left: 20px;
+  box-shadow: 0 2px 4px black;
+  font-size: 16px;
+  padding: 5px;
+  background-color: rgb(242, 248, 253);
+  font-family: Segoe print;
+  border-radius: 5px;
+  color: #343333;
+}
+
+footer a {
+  text-decoration: none;
+  box-shadow: 0 2px 4px black;
+  font-size: 12px;
+  padding: 0.2em;
+  background-color: aliceblue;
+  font-family: Segoe print;
+  border-radius: 5px;
+}
+footer {
+  background-color: rgb(227, 225, 222);
+  text-align: center;
+  padding: 16px;
+  margin-top: 50px;
+}
+.natrag:hover {
+  background-color: rgb(194, 225, 252);
+}
+
+h2 {
+  font-size: 35px;
+  font-family: Lucida caligraphy;
+  color: rgb(61, 55, 55);
+  background-color: rgb(227, 225, 222);
+  text-align: center;
+  padding: 16px;
+  box-shadow: 0 2px 4px black;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+h3 {
+  font-size: 30px;
+  color: rgb(57, 52, 52);
+  font-family: Lucida caligraphy;
+  margin-bottom: 0;
+  margin-top: 15px;
+  margin-left: 200px;
+}
+
+.layout-desno {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  background-color: white;
+}
+
+/* Velika slika (slides) neka zauzme većinu prostora */
+.mySlides {
+  width: 70%;
+}
+
+/* Thumbnaili postaju stupac */
+.layout-desno .row {
+  display: flex;
+  flex-direction: column;
+  width: 27%;
+}
+
+.layout-desno .column {
+  width: 100%;
+  margin: 5px 0;
+}
+
+.layout-desno .column img {
+  width: 100%;
+  height: 80px; /* smanji thumbnail visinu */
+  object-fit: cover; /* da budu uredni */
+  border-radius: 4px;
+}
+
+.g1 {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+aside {
+  margin-left: 50px;
+}
+
+aside p {
+  margin-top: 40px;
+}
+
+.g2 {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.g2 .row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 stupca */
+  gap: 5px; /* razmak između slika */
+  margin-top: 10px;
+}
+
+/*primjeri za narudžbu*/
+.card-container {
+  display: flex;
+  justify-self: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  flex-basis: 30%;
+  margin-left: 5px;
+  margin-top: 40px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgb(0, 0, 0);
+  background-color: white;
+  width: 150px;
+  margin: 10px;
+  text-align: center;
+  font-family: Lucida caligraphy;
+  padding: 2px;
+  height: 330px;
+  border-radius: 5px;
+}
+
+.card:hover {
+  cursor: pointer;
+  transform: translateY(5px);
+}
+
+.card img {
+  max-width: 100px;
+  margin-top: 10px;
+}
+
+.card p {
+  font-family: Lucida caligraphy;
+  margin: 10px;
+  font-size: 16px;
+}
+
+p {
+  text-align: center;
+  font-family: Segoe print;
+  color: #393838;
+  font-size: 20px;
+}
+
+h4 {
+  margin: 3px;
+  color: #343333;
+}
+
+.card button {
+  border-radius: 6px;
+  margin-top: 10px;
+  padding: 10px;
+  color: white;
+  background-color: #474747;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+  font-size: 14px;
+  font-family: Lucida caligraphy;
+}
+
+.card button:hover {
+  opacity: 0.7;
+}
+
+/*popup*/
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 8000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.show {
+  display: flex;
+}
+
+.modal-content {
+  background: rgb(251, 243, 243);
+  width: 500px;
+  max-width: 90%;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 15px;
+  box-shadow: 0 4px 6px white;
+  justify-content: center;
+}
+
+.modal-left {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.modal-left img {
+  width: 180px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px black;
+}
+
+.modal-left h3 {
+  color: #393838;
+  margin-left: 50px;
+}
+
+.modal-right {
+  margin-top: 45px;
+  margin-left: 50px;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+select {
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: #474747;
+}
+
+.close-modal {
+  font-size: 34px;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 50px;
+  color: white;
+  z-index: 10000;
+}
+
+.close-modal:hover {
+  background-color: rgba(9, 9, 9, 0.3);
+}
+
+#modal-order-btn {
+  margin-top: 15px;
+  background-color: rgb(253, 247, 240);
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: Segoe print;
+  box-shadow: 0 2px 4px black;
+}
+
+#modal-order-btn:hover {
+  background-color: aliceblue;
+}
+
+label {
+  font-size: 18px;
+  font-family: Lucida caligraphy;
+  color: #322b2b;
+}
+
+.qty-btn {
+  cursor: pointer;
+}
+
+/*košarica*/
+/* SIDEBAR KOŠARICA */
+#cart-toggle {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 9300;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f7f7f7;
+  cursor: pointer;
+  font-family: Segoe print, sans-serif;
+}
+
+#cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -360px; /* skriveno */
+  width: 340px;
+  max-width: 85%;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.3);
+  padding: 16px;
+  box-sizing: border-box;
+  transition: right 0.3s ease;
+  z-index: 12000;
+  overflow-y: auto;
+}
+
+#cart-sidebar.open {
+  right: 0;
+}
+
+#cart-items {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.cart-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info small {
+  display: block;
+}
+
+.remove-item {
+  background: #ff6b6b;
+  border: none;
+  padding: 5px 10px;
+  color: white;
+  margin-top: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.remove-item:hover {
+  background: #ff4b4b;
+}
+
+.cart-close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* CHECKOUT U SIDEBARU */
+.checkout-panel {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  display: none;
+}
+
+.checkout-panel.show {
+  display: block;
+}
+
+.checkout-panel label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.checkout-panel input,
+.checkout-panel select {
+  width: 100%;
+  padding: 4px 6px;
+  margin-top: 2px;
+  box-sizing: border-box;
+}
+
+#checkout-btn,
+#submit-order {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  background-color: #474747;
+  color: white;
+  cursor: pointer;
+  font-family: Lucida caligraphy, sans-serif;
+}
+
+#checkout-btn:hover,
+#submit-order:hover {
+  opacity: 0.9;
+}
+
+.order-message {
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+  gap: 8px;
+}
+
+.qty-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #ddd;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.qty-btn:hover {
+  background: #ccc;
+}
+
+.qty-number {
+  font-size: 16px;
+  min-width: 20px;
+  text-align: center;
+}
